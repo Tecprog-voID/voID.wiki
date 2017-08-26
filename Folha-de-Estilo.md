@@ -13,7 +13,7 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 ------
 ## Índice
 
-[1. Arquivos Header](https://github.com/Tecprog-voID/voID/wiki/Arquivos-Header)  
+[1. Arquivos Header](#1-arquivos-header)  
 [2. Escopo](#2-escopo)    
 - [2.1 Includes](#2-1-includes)    
 - [2.2 Namespaces](#2.2-namespaces)      
@@ -55,6 +55,23 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 
 ## 1. Arquivos ```Header```
 
+Todo arquivo .cpp deve ter um .hpp correspondente, com mesmo nome. Ambos devem ter o nome da classe a qual eles implementam.
+
+Exemplo:
+
+Nome da Classe: 
+```C++
+class Player : public Object   
+```
+
+Nome dos Arquivos:   
+```C++
+player.cpp
+
+player.hpp
+```     
+
+
 ## 2. Escopo
 ### 2.1  Includes
 
@@ -70,12 +87,12 @@ Os nomes dos includes das bibliotecas padrões do C/C++ deve estar entre os cara
 Exemplo:
 
 ``` c++
-#include "Engine/GameObject.h"  
-#include "Engine/SceneManager.h"
-#include "Engine/Scene.h"
-#include "Engine/Timer.h"
+#include "Engine/GameObject.hpp"  
+#include "Engine/SceneManager.hpp"
+#include "Engine/Scene.hpp"
+#include "Engine/Timer.hpp"
 
-#include "Globals/EngineGlobals.h"
+#include "Globals/EngineGlobals.hpp"
 
 #include <math.h>
 #include <vector>
@@ -130,8 +147,7 @@ class CentralLightScript1
 ``` 
 
 ### 3.2 Atributos
-Para atributos, o padrão adotado é o "lowerCamelCase".   
-Para atributos privados é adotado o “m_” antes da variável.
+Para atributos, o padrão adotado deve ser o "lowerCamelCase"com o uso do prefixo “m_” antes do nome da variável.
 
 Exemplo:
 ``` c++
@@ -152,7 +168,7 @@ void Start() override;
 
 ### 3.4 Variáveis
 	
-Para variáveis, o padrão usado deve ser o "lowercase". 
+Para variáveis, o padrão usado deve ser o "snake_case". 
 
 ``` c++
 int number;
@@ -160,7 +176,7 @@ int number;
 
 ### 3.5 Namespaces
 	
-Para namespaces, o padrão usado deve ser o "lowercase". 
+Para namespaces, o padrão usado deve ser o "snake_case". 
 
 ``` c++
 using namespace std;
