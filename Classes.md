@@ -15,36 +15,36 @@ As declarações devem vir na ordem do mais aberto (```public```) para o mais fe
 	
 Exemplo:
 ``` c++
-	class Animation : public Component {
-public:
+class Animation : public Component {
+    public:
 
-    Animation(GameObject *owner, Image *image, bool playOnStart = false);
-    inline void SetHasExitTime(bool condition) { m_hasExitTime = condition; };
-    inline void SetFramesPerSecond(int frames) { m_framesPerSecond = frames; };
-    inline Frame *GetCurrentFrame() { return m_frames[m_currentFrame]; };
-    void ComponentUpdate() override;
-    void Start() override;
-    void SetPlaying(bool condition);
-    void SetLoop(bool condition);
-    void SetFlip(bool horizontal, bool vertical);
-    void AddFrame(Frame *frame);
-    void DrawCurrentFrame();
-    std::string GetComponentName() override { return "Animation"; };
-    bool IsPlaying(){return m_isPlaying;}
+        Animation(GameObject *owner, Image *image, bool playOnStart = false);
+        inline void SetHasExitTime(bool condition) { m_hasExitTime = condition; };
+        inline void SetFramesPerSecond(int frames) { m_framesPerSecond = frames; };
+        inline Frame *GetCurrentFrame() { return m_frames[m_currentFrame]; };
+        void ComponentUpdate() override;
+        void Start() override;
+        void SetPlaying(bool condition);
+        void SetLoop(bool condition);
+        void SetFlip(bool horizontal, bool vertical);
+        void AddFrame(Frame *frame);
+        void DrawCurrentFrame();
+        std::string GetComponentName() override { return "Animation"; };
+        bool IsPlaying(){return m_isPlaying;}
 
-private:
+    private:
 
-    int m_framesQuantity = 0;
-    int m_currentFrame = 0;
-    int m_framesPerSecond = 12;
-    bool m_isPlaying = false;
-    bool m_hasExitTime = false;
-    bool m_loop = false;
-    bool m_verticalFlip = false;
-    bool m_horizontalFlip = false;
-    Uint32 m_lastDraw = 0;
-    std::vector<Frame *> m_frames;
-    Image *m_image = nullptr;
+        int m_framesQuantity = 0;
+        int m_currentFrame = 0;
+        int m_framesPerSecond = 12;
+        bool m_isPlaying = false;
+        bool m_hasExitTime = false;
+        bool m_loop = false;
+        bool m_verticalFlip = false;
+        bool m_horizontalFlip = false;
+        Uint32 m_lastDraw = 0;
+        std::vector<Frame *> m_frames;
+        Image *m_image = nullptr;
 };
 ```
 
@@ -57,11 +57,11 @@ Apenas destrutores virtuais sao permitidos, quando necessários.
 ``` c++
 Animation(GameObject *owner, Image *image, bool playOnStart = false);
 
-~Animation( ); 
+~Animation(); 
 ```
 .cpp
 ``` c++
-Animation::Animation(GameObject *owner, Image *image, bool playOnStart) : Component(owner, C_DRAW) { }
+Animation::Animation(GameObject *owner, Image *image, bool playOnStart) : Component(owner, C_DRAW) {}
 ```
 
 ### 4.3 Métodos e Funções
