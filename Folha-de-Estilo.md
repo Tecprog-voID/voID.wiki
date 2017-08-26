@@ -13,7 +13,7 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 ------
 ## Índice
 
-[1. Arquivos Header](#1-arquivos-header)  
+[1. Arquivos Header](https://github.com/Tecprog-voID/voID/wiki/Arquivos-Header)  
 [2. Escopo](#2-escopo)    
 - [2.1 Includes](#2-1-includes)    
 - [2.2 Namespaces](#2.2-namespaces)      
@@ -54,23 +54,6 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 
 
 ## 1. Arquivos ```Header```
-
-Todo arquivo .cpp deve ter um .hpp correspondente, com mesmo nome. Ambos devem ter o nome da classe a qual eles implementam.
-
-Exemplo:
-
-Nome da Classe: 
-```C++
-class Player : public Object   
-```
-
-Nome dos Arquivos:   
-```C++
-player.cpp
-
-player.hpp
-```     
-
 
 ## 2. Escopo
 ### 2.1  Includes
