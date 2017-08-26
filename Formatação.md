@@ -13,7 +13,7 @@
 ## 5.1 Indentação
 	
 Para indentação será usado o padrão de tabulação de 4 espaços.
-``` c++
+``` C++
 CameraSystem::CameraSystem() {
     this->cameraSpeed=32;
 }
@@ -28,10 +28,9 @@ Para quebras de linha, em casos de expressões muito grandes, deve-se usar os se
 ``` c++
 int result;
 result = SDL_RenderCopyEx(SDLSystem::GetInstance()->GetRenderer(),
-    img->GetTexture(), img->GetRect(), &dest,
-    img->GetRotationAngle(),
-    img->GetSDLPivot(),
-    img->GetSDLFlip() );
+                          img->GetTexture(), img->GetRect(), &dest,
+                          img->GetRotationAngle(), img->GetSDLPivot(),
+                          img->GetSDLFlip());
 
 if (result < 0) {
     ERROR(SDL_GetError());
@@ -42,9 +41,11 @@ if (result < 0) {
 
 ``` c++
 if(((posR1.m_x <= (posR2.m_x + r2->GetWidth())) && ((posR1.m_x + r1->GetWidth())>=posR2.m_x)) 
-&& ((posR1.m_y <=(posR2.m_y + r2->GetHeight())) && ((posR1.m_y + r1->GetHeight())>=posR2.m_y)) 
-&& (r1->m_owner->active) && (r2->m_owner->active))
-  collision=true;
+     && ((posR1.m_y <=(posR2.m_y + r2->GetHeight())) 
+     && ((posR1.m_y + r1->GetHeight())>=posR2.m_y)) 
+     && (r1->m_owner->active) && (r2->m_owner->active)) {
+    collision=true;
+}
 ```
 
 ### 5.3 Operadores
@@ -62,7 +63,7 @@ As chaves devem ser abertas na mesma linha do término da expressão ou declara�
 Exemplo:
 ``` c++
 CameraSystem::CameraSystem() {
-this->cameraSpeed = 32;
+    this->cameraSpeed = 32;
 }
 ```
 
@@ -72,7 +73,7 @@ Em uma estrutura de controle, deve-se ter 1 espaço entre operadores condicionai
 Exemplo:
 ``` c++
 if (!m_instance) {
-m_instance = new AudioController();
+    m_instance = new AudioController();
 }
 ```
 O ```else``` deve estar separado com 1 espaço antes e depois e sua chave de abertura deve estar na mesma linha.
