@@ -1,6 +1,6 @@
 # Folha de Estilo
 
-Este documento descreve as convenções adotadas para o desenvolvimento do jogo voID.
+Este documento descreve as convenções da linguagem C++, que serão adotadas para o desenvolvimento do jogo voID.
 
 ### Histórico de Revisões
 
@@ -53,7 +53,7 @@ Este documento descreve as convenções adotadas para o desenvolvimento do jogo 
 ---    
 
 
-## 1. Arquivos Header
+## 1. Arquivos ```Header```
 
 Todo arquivo .cpp deve ter um .hpp correspondente, com mesmo nome. Ambos devem ter o nome da classe a qual eles implementam.
 
@@ -126,9 +126,9 @@ bool m_isPlaying = false;
 bool m_hasExitTime = false;
 ```
 
-### 2.4 Variáveis globais e estáticas (static)
+### 2.4 Variáveis globais e estáticas (```static```)
 
-Variáveis estáticas devem ser usadas somente quando necessário devido a seus riscos de variações e mau uso ao longo do código, quando não utilizada como constante (const).
+Variáveis estáticas devem ser usadas somente quando necessário devido a seus riscos de variações e mau uso ao longo do código, quando não utilizada como constante (```const```).
 
 Exemplo:
 ``` c++
@@ -159,7 +159,7 @@ double m_rotation = 0;
 
 ### 3.3 Métodos, Funções
 
-Para métodos e funções, o padrão usado deve ser o "CamelCase". Métodos e Funções devem conter pelo menos um verbo e um substantivo.
+Para métodos e funções, o padrão usado deve ser o "CamelCase". Métodos e Funções devem conter pelo menos um verbo e um substantivo, e não possuem espaço.
 
 ``` c++
 public:
@@ -336,7 +336,7 @@ this->cameraSpeed = 32;
 }
 ```
 
-### 5.5 Estruturas de Controle (if, switch)	 	 	
+### 5.5 Estruturas de Controle (```if, switch```)	 	 	
 Em uma estrutura de controle, deve-se ter 1 espaço entre operadores condicionais e condições, e entre a chave de abertura:
 
 Exemplo:
@@ -356,7 +356,7 @@ if (m_is_music) {
 }
 ```
 
-### 5.6 Estruturas de Repetição (while, for, do-while)	
+### 5.6 Estruturas de Repetição (```while, for, do-while```)	
 Mesmo que seja um ```for``` de uma linha, é preciso abrir sempre as chaves. O mesmo vale para o ```if```. 
 
 ``` c++
@@ -381,3 +381,28 @@ for (auto result : m_aMap) {
         result.second→SetPlaying(false);
     }
 }
+```
+
+### 5.7 Variáveis e Atributos
+
+### 5.8 Structs e Enums
+
+## 6. Comentários
+### 6.1 Comentário de Linha
+Para comentários de uma única linha devem ser utilizadas barras duplas.
+
+Exemplo:
+``` c++
+// image handling
+```
+### 6.2 Comentário de Bloco
+Para comentários de duas ou mais linhas, devem ser utilizadas a barra com o asterisco.  
+
+Exemplo: 
+``` c++
+/*auto map = new GameObject("Map", new Vector(-5250 ,-5000),10500,10500);
+  // Renderer
+  auto mapImage = new Image("assets/world.png", 0, 0, 3500, 3500);
+  auto mapRenderer = new Renderer(map, mapImage);
+  */
+```
