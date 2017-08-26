@@ -14,11 +14,7 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 ## Índice
 
 [1. Arquivos Header](https://github.com/Tecprog-voID/voID/wiki/Arquivos-Header)  
-[2. Escopo](https://github.com/Tecprog-voID/voID/wiki/Escopo)    
-- [2.1 Includes]( )    
-- [2.2 Namespaces]( )      
-- [2.3 Variáveis Locais]()  
-- [2.4 Variáveis globais e estáticas (static)]( )  
+[2. Escopo](https://github.com/Tecprog-voID/voID/wiki/Escopo)     
 
 [3. Nomenclatura](#3-nomenclatura)   
 - [3.1 Classes e Enums](#3.1-classes)   
