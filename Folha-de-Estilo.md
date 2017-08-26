@@ -14,8 +14,8 @@ Este documento descreve as convenções adotadas para o desenvolvimento do jogo 
 ## Índice
 
 [1. Arquivos Header (.hpp)](#1-Arquivos-Header)  
-[2.  Escopo](#2-Escopo)    
-- [2.1  Includes](#2.1-Includes)    
+[2. Escopo](#2-Escopo)    
+- [2.1 Includes](#2.1-Includes)    
 - [2.2 Namespaces](#2.2-Namespaces)      
 - [2.3 Variáveis Locais](#2.3-Variáveis-Locais)  
 - [2.4 Variáveis globais e estáticas (static)](#2.4-Variáveis-Globais)  
@@ -48,4 +48,53 @@ Este documento descreve as convenções adotadas para o desenvolvimento do jogo 
 [6. Comentários](#6-Comentários)   
 
 - [6.1 Comentário de Linha](#6.1-Comentário-de-Linha)   
-- [6.2 Comentário de Bloco](#6.2-Comentário-de-Bloco)     
+- [6.2 Comentário de Bloco](#6.2-Comentário-de-Bloco) 
+
+---    
+
+
+## 1. Arquivos Header (.hpp)
+
+Todo arquivo .cpp deve ter um .hpp correspondente, com mesmo nome. Ambos devem ter o nome da classe a qual eles implementam.
+
+Exemplo:
+
+Nome da Classe: 
+```C++
+class Player : public Object   
+```
+
+Nome dos Arquivos:   
+```C++
+player.cpp
+
+player.hpp
+```     
+
+
+## 2. Escopo
+### 2.1  Includes
+
+##### Ordem dos includes:   
+Header do arquivo fonte;   
+Bibliotecas da engine;    
+Bibliotecas específicas do jogo;    
+Bibliotecas padrões do C/C++   
+
+Entre cada grupo de includes acima, deverá ser pulada uma linha.   
+Os nomes dos includes das bibliotecas padrões do C/C++ deve estar entre os caracteres “<” e “>”. Os demais deverão estar entre aspas duplas.    
+
+Exemplo:
+
+``` c++
+#include "Engine/GameObject.h"  
+#include "Engine/SceneManager.h"
+#include "Engine/Scene.h"
+#include "Engine/Timer.h"
+
+#include "Globals/EngineGlobals.h"
+
+#include <math.h>
+#include <vector>
+```
+
