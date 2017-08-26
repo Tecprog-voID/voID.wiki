@@ -13,12 +13,12 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 ------
 ## Índice
 
-[1. Arquivos Header](#1-arquivos-header)  
-[2. Escopo](#2-escopo)    
-- [2.1 Includes](#2-1-includes)    
-- [2.2 Namespaces](#2.2-namespaces)      
-- [2.3 Variáveis Locais](#2.3-variáveis-locais)  
-- [2.4 Variáveis globais e estáticas (static)](#2.4-Variáveis-Globais)  
+[1. Arquivos Header](https://github.com/Tecprog-voID/voID/wiki/Arquivos-Header)  
+[2. Escopo](https://github.com/Tecprog-voID/voID/wiki/Escopo)    
+- [2.1 Includes]( )    
+- [2.2 Namespaces]( )      
+- [2.3 Variáveis Locais]()  
+- [2.4 Variáveis globais e estáticas (static)]( )  
 
 [3. Nomenclatura](#3-nomenclatura)   
 - [3.1 Classes e Enums](#3.1-classes)   
@@ -52,90 +52,6 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 
 ---    
 
-
-## 1. Arquivos ```Header```
-
-Todo arquivo .cpp deve ter um .hpp correspondente, com mesmo nome. Ambos devem ter o nome da classe a qual eles implementam.
-
-Exemplo:
-
-Nome da Classe: 
-```C++
-class Player : public Object   
-```
-
-Nome dos Arquivos:   
-```C++
-player.cpp
-
-player.hpp
-```     
-
-
-## 2. Escopo
-### 2.1  Includes
-
-##### Ordem dos includes:   
-Header do arquivo fonte;   
-Bibliotecas da engine;    
-Bibliotecas específicas do jogo;    
-Bibliotecas padrões do C/C++   
-
-Entre cada grupo de includes acima, deverá ser pulada uma linha.   
-Os nomes dos includes das bibliotecas padrões do C/C++ deve estar entre os caracteres “<” e “>”. Os demais deverão estar entre aspas duplas.    
-
-Exemplo:
-
-``` c++
-#include "Engine/GameObject.hpp"  
-#include "Engine/SceneManager.hpp"
-#include "Engine/Scene.hpp"
-#include "Engine/Timer.hpp"
-
-#include "Globals/EngineGlobals.hpp"
-
-#include <math.h>
-#include <vector>
-```
-
-### 2.2 Namespaces
-
-Os namespaces devem ser usados ​​sempre que possível.   
-Namespaces sempre devem ser nomeados.
-
-Exemplo:
-
-``` c++
-using namespace std;
-```
-
-
-### 2.3 Variáveis Locais
-
-Variáveis globais devem ser evitadas ao máximo.  
-As variáveis devem ser declaradas o mais próximo do seu uso possível.   
-Todas as variáveis devem ser inicializadas.  
-
-Exemplo:
-
-``` c++
-int m_framesQuantity = 0;
-int m_currentFrame = 0;
-int m_framesPerSecond = 12;
-bool m_isPlaying = false;
-bool m_hasExitTime = false;
-```
-
-### 2.4 Variáveis globais e estáticas (```static```)
-
-Variáveis estáticas devem ser usadas somente quando necessário devido a seus riscos de variações e mau uso ao longo do código, quando não utilizada como constante (```const```).
-
-Exemplo:
-``` c++
-static MenuController *m_instance;
-```
-
-[Início](#Índice)
 
 ## 3. Nomenclatura
 ### 3.1 Classes e Enums
