@@ -126,4 +126,13 @@ bool m_isPlaying = false;
 bool m_hasExitTime = false;
 ```
 
+### 2.4 Variáveis globais e estáticas (static)
 
+Variáveis estáticas devem ser usadas somente quando necessário devido a seus riscos de variações e mau uso ao longo do código, quando não utilizada como constante (const).
+
+Exemplo:
+``` c++
+static MenuController *m_instance;
+```
+
+[Início](#Índice)
