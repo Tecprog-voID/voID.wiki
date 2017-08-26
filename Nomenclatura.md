@@ -10,7 +10,7 @@
 
 ## 3. Nomenclatura
 ### 3.1 Classes e Enums
-A Nomenclatura deve seguir o padrão "CamelCase" para Classes e Enums. Nomes de classes devem ser compostos por substantivos.
+A Nomenclatura deve seguir o padrão "CamelCase" para Classes e Enums. Nomes de classes devem ser compostos por ao menos um substantivo.
 	
 Exemplo:
 ``` c++
@@ -18,7 +18,7 @@ class CentralLightScript1
 ``` 
 
 ### 3.2 Atributos
-Para atributos, o padrão adotado deve ser o "lowerCamelCase"com o uso do prefixo “m_” antes do nome da variável.
+Para atributos, o padrão adotado deve ser o "lowerCamelCase" com o uso do prefixo “m_” antes do nome da variável.
 
 Exemplo:
 ``` c++
@@ -39,7 +39,7 @@ void Start() override;
 
 ### 3.4 Variáveis
 	
-Para variáveis, o padrão usado deve ser o "snake_case". 
+Para variáveis, o padrão usado deve ser o "lowerCamelCase". 
 
 ``` c++
 int number;
