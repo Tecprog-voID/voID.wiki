@@ -1,3 +1,8 @@
+- [2.1 Includes]( )    
+- [2.2 Namespaces]( )      
+- [2.3 Variáveis Locais]()  
+- [2.4 Variáveis globais e estáticas (static)]( ) 
+----
 
 ## 2. Escopo
 ### 2.1  Includes
