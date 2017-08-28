@@ -24,7 +24,16 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 - #### [4.1 Ordem de Declaração](https://github.com/Tecprog-voID/voID/wiki/4.-Classes#41-ordem-de-declara%C3%A7%C3%A3o)   
 - #### [4.2 Construtores e Destrutores](https://github.com/Tecprog-voID/voID/wiki/4.-Classes#42-construtores-e-destrutores)   
 - #### [4.3 Métodos e Funções](https://github.com/Tecprog-voID/voID/wiki/4.-Classes#43-m%C3%A9todos-e-fun%C3%A7%C3%B5es) 
-#### [5. Formatação](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o)   
+#### [5. Formatação](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o)  
+- #### [5.1 Indentação](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#51-indenta%C3%A7%C3%A3o)   
+- #### [5.2 Tamanho máximo da linha](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#52-tamanho-m%C3%A1ximo-da-linha)   
+- #### [5.3 Operadores](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#53-operadores)   
+- #### [5.4 Chaves](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#54-chaves)   
+- #### [5.5 Estruturas de Controle (if, switch)](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#55-estruturas-de-controle-if-switch)   
+- #### [5.6 Estruturas de Repetição (while, for, do-while)](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#56-estruturas-de-repeti%C3%A7%C3%A3o-while-for-do-while)   
+- #### [5.7 Variáveis e Atributos](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#57-vari%C3%A1veis-e-atributos)   
+- #### [5.8 Structs e Enums](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#58-structs-e-enums)
+- #### [5.9 Métodos](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#59-m%C3%A9todos)   
 #### [6. Comentários](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios)   
 
 ---    
