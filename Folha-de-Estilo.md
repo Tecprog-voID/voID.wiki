@@ -1,4 +1,4 @@
-# Folha de Estilo
+
 
 Este documento descreve as convenções da linguagem C++, que serão adotadas para o desenvolvimento do jogo voID.
 
