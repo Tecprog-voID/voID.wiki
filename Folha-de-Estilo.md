@@ -34,6 +34,8 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 - #### [5.7 Variáveis e Atributos](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#57-vari%C3%A1veis-e-atributos)   
 - #### [5.8 Structs e Enums](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#58-structs-e-enums)
 - #### [5.9 Métodos](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o#59-m%C3%A9todos)   
-### [6. Comentários](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios)   
+### [6. Comentários](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios) 
+- #### [6.1 Comentário de 1 Linha](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#61-coment%C3%A1rio-de-1-linha)   
+- #### [6.2 Comentário de 2 ou Mais Linhas](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#62-coment%C3%A1rio-de-2-ou-mais-linhas)     
 
 ---    
