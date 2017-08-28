@@ -21,6 +21,9 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 - #### [3.7 Structs](https://github.com/Tecprog-voID/voID/wiki/3.-Nomenclatura#37-structs)   
 - #### [3.8 Ponteiros](https://github.com/Tecprog-voID/voID/wiki/3.-Nomenclatura#38-ponteiros)
 #### [4. Classes](https://github.com/Tecprog-voID/voID/wiki/4.-Classes)   
+- #### [4.1 Ordem de Declaração](https://github.com/Tecprog-voID/voID/wiki/4.-Classes#41-ordem-de-declara%C3%A7%C3%A3o)   
+- #### [4.2 Construtores e Destrutores](https://github.com/Tecprog-voID/voID/wiki/4.-Classes#42-construtores-e-destrutores)   
+- #### [4.3 Métodos e Funções](https://github.com/Tecprog-voID/voID/wiki/4.-Classes#43-m%C3%A9todos-e-fun%C3%A7%C3%B5es) 
 #### [5. Formatação](https://github.com/Tecprog-voID/voID/wiki/5.-Formata%C3%A7%C3%A3o)   
 #### [6. Comentários](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios)   
 
