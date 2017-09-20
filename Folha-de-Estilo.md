@@ -38,6 +38,6 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 - #### [6.1 Comentário de 1 Linha](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#61-coment%C3%A1rio-de-1-linha)   
 - #### [6.2 Comentário de 2 ou Mais Linhas](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#62-coment%C3%A1rio-de-2-ou-mais-linhas)   
 - #### [6.3 Comentário de Arquivo](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#63-comentário-de-arquivo)
-- #### [6.4 Comentário de Função/Procedimento](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#64-comentário-de-funçãoprocedimento)  
-
+- #### [6.4 Comentário de Função/Procedimento](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#64-comentário-de-funçãoprocedimento)    
+- #### [6.5 Comentário de Variável](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#65-coment%C3%A1rio-de-vari%C3%A1vel)
 ---    
