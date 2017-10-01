@@ -41,4 +41,5 @@ Este documento descreve as convenções da linguagem C++, que serão adotadas pa
 - #### [6.4 Comentário de Função/Procedimento](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#64-comentário-de-funçãoprocedimento)    
 - #### [6.5 Comentário de Variável](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#65-coment%C3%A1rio-de-vari%C3%A1vel)
 - #### [6.6 Comentário de Parágrafo de Código](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#66-coment%C3%A1rio-de-par%C3%A1grafo-de-c%C3%B3digo)
+- #### [6.7 Comentário de Estrutura de Repetição](https://github.com/Tecprog-voID/voID/wiki/6.-Coment%C3%A1rios#67-coment%C3%A1rio-de-estrutura-de-repeti%C3%A7%C3%A3o) 
 ---    
